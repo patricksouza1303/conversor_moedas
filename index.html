@@ -9,11 +9,17 @@
 <body>
     <main>
         <h1>Conversor de Moedas v2.0</h1>
-        <form action="conversao.php" method="get">
-            <label for="din">Digite o apenas o valor, em real brasileiro</label>
-            <input type="number" name="din" id="din" step="0.01">
-            <input type="submit" value="Converter">
-        </form>
+        
+         <form>
+            <label for="din">Insira o valor:</label>
+            <input type="number" name="din" id="din" step="0.01" required>
+
+            <br>
+
+            <button type="submit" formmethod="get" formaction="conversaoDolar.php">Converter para Dolar</button>
+
+            <button type="submit" formmethod="get" formaction="conversaoEuro.php">Converter para Euro</button>
+         </form>
     </main>    
 </body>
 </html>

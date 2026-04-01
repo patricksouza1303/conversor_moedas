@@ -9,7 +9,7 @@
 
 body {
     background-color: #15142b;
-    background-image: linear-gradient(180deg, #372991, #15142b);
+    background-image: linear-gradient(180deg, #c04ead, #381035);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
@@ -162,7 +162,7 @@ input[type=text], [type=number], select, input[type=date], input[type=date], inp
   
 input[type=submit] {
     width: 100%;
-    background-color: #4CAF50;
+    background-color: #39883b;
     font-size: 1em;
     color: white;
     padding: 10px 20px;
@@ -194,7 +194,7 @@ input[type=reset]:hover {
 
 input[type=button], button {
     width: 100%;
-    background-color: #372991;
+    background-color: #910c91;
     font-size: 1em;
     color: white;
     padding: 10px 20px;
@@ -205,11 +205,11 @@ input[type=button], button {
 }
 
 input[type=button]:hover, button:hover {
-    background-color: #291f6c;
+    background-color: #910c91;
 }
 
 fieldset {
-    border: 0.5px dotted #372991;
+    border: 0.5px dotted #680868;
 }
 
 fieldset > legend {
